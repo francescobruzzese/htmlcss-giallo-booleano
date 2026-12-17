@@ -86,8 +86,9 @@ body {
 
     .recipe-card .recipe-video {
         flex-grow: 1;
-        object-fit: contain;
-        flex-shrink: 1;
+        height: auto;
+        aspect-ratio: 16 / 9;
+
     }
 
     ul li {
@@ -104,6 +105,7 @@ body {
     .btn {
         display: flex;
         align-items: center;
+        padding: 7px 35px;
     }
 
     footer {
